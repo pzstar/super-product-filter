@@ -4,7 +4,7 @@
  * Plugin Name:       Super Product Filter for WooCommerce
  * Plugin URI:        https://demo.hashthemes.com/super-woocommerce-product-filter/
  * Description:       Ajax Filter For WooCommerce Products - Simplify your Search, Save your Time.
- * Version:           2.1.0
+ * Version:           2.1.1
  * Author:            HashThemes
  * Author URI:        https://hashthemes.com
  * License:           GPL-2.0+
@@ -54,12 +54,13 @@ function super_product_filter_run() {
 
     if (is_plugin_active('woocommerce/woocommerce.php')) {
         if (!is_plugin_active('super-woocommerce-product-filter/super-woocommerce-product-filter.php')) {
-            define('SWPF_VERSION', '2.1.0');
+            define('SWPF_VERSION', '2.1.1');
             define('SWPF_PATH', plugin_dir_path(__FILE__));
             define('SWPF_URL', plugin_dir_url(__FILE__));
             define('SWPF_BASENAME', plugin_basename(__FILE__));
             require plugin_dir_path(__FILE__) . 'includes/class-super-product-filter.php';
             require plugin_dir_path(__FILE__) . 'includes/icon-names-migration.php';
+            require plugin_dir_path(__FILE__) . 'admin/inc/sale.php';
             $plugin = new Super_Product_Filter();
             $plugin->run();
         }

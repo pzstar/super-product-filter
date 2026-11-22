@@ -26,6 +26,7 @@ if (!defined('WP_UNINSTALL_PLUGIN')) {
 function swpf_uninstall_current_site() {
     // State that only ever described a running copy of the plugin.
     delete_option('swpf_seo_defaults_set');
+    delete_option('swpf_hidden_sales');
 
     $swpf_general_settings = get_option('swpf_general_settings');
     $swpf_delete_everything = is_array($swpf_general_settings)

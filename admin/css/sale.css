@@ -1,0 +1,468 @@
+.swpf-sale-blackfriday {
+    --swpf-sale-strip: #101114;
+    --swpf-sale-strip-text: #fff;
+    --swpf-sale-hot: #e8341c;
+    --swpf-sale-hot-text: #fff;
+}
+
+.swpf-sale-newyear {
+    --swpf-sale-strip: #8e1023;
+    --swpf-sale-strip-text: #fff;
+    --swpf-sale-hot: #c8102e;
+    --swpf-sale-hot-text: #fff;
+}
+
+/* Menu badge and Plugins row link */
+#adminmenu .swpf-sale-badge {
+    display: inline-block;
+    margin-left: 4px;
+    padding: 0 6px;
+    border-radius: 9px;
+    background: #e8341c;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 17px;
+    text-transform: uppercase;
+    vertical-align: top;
+}
+
+.rtl #adminmenu .swpf-sale-badge {
+    margin-left: 0;
+    margin-right: 4px;
+}
+
+.plugins .swpf-sale-link {
+    color: #b32d2e;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Tag beside the builder's Upgrade to Pro button */
+.swpf-sale-tag {
+    display: inline-block;
+    margin: 0 auto 0 10px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: var(--swpf-sale-hot);
+    color: var(--swpf-sale-hot-text);
+    font-size: 12px;
+    font-weight: 700;
+    vertical-align: middle;
+}
+
+/* Filters list card, in the builder's look; a .notice so core moves it under the title */
+.swpf-sale-card.notice {
+    --swpf-sale-accent: var(--wp-admin-theme-color, #3858e9);
+    --swpf-sale-ink: #1d2327;
+    --swpf-sale-muted: #646970;
+    --swpf-sale-line: #e3e5e8;
+    --swpf-sale-sunken: #f7f8f9;
+    margin: 16px 0 20px;
+    padding: 0;
+    border: 1px solid var(--swpf-sale-line);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--swpf-sale-ink);
+    font-size: 13px;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 12px 28px -16px rgba(16, 24, 40, .18);
+    overflow: hidden;
+}
+
+.swpf-sale-strip {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 10px 9px 18px;
+    background: var(--swpf-sale-strip);
+    color: var(--swpf-sale-strip-text);
+}
+
+.swpf-sale-strip-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.swpf-sale-strip-label .dashicons {
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+}
+
+.swpf-sale-strip-off {
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: var(--swpf-sale-hot);
+    color: var(--swpf-sale-hot-text);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.swpf-sale-card .swpf-sale-hide {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    margin-left: auto;
+    border-radius: 50%;
+    color: rgba(255, 255, 255, .7);
+    text-decoration: none;
+}
+
+.swpf-sale-card .swpf-sale-hide:hover,
+.swpf-sale-card .swpf-sale-hide:focus {
+    background: rgba(255, 255, 255, .14);
+    color: #fff;
+}
+
+.swpf-sale-card .swpf-sale-hide:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 1px;
+}
+
+.swpf-sale-body {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+}
+
+/* Shop sidebar */
+.swpf-sale-filters {
+    padding: 18px;
+    border-right: 1px solid var(--swpf-sale-line);
+    background: var(--swpf-sale-sunken);
+}
+
+.swpf-sale-heading {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.swpf-sale-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 10px 0 2px;
+}
+
+.swpf-sale-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 3px 4px 3px 10px;
+    border: 1px solid color-mix(in srgb, var(--swpf-sale-accent) 35%, #fff);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--swpf-sale-accent) 8%, #fff);
+    color: var(--swpf-sale-accent);
+    font-size: 12px;
+    font-weight: 600;
+    animation: swpf-sale-pop .3s ease both;
+}
+
+.swpf-sale-chip + .swpf-sale-chip {
+    animation-delay: .15s;
+}
+
+.swpf-sale-chip .dashicons {
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+}
+
+@keyframes swpf-sale-pop {
+    from {
+        opacity: 0;
+        transform: scale(.7);
+    }
+}
+
+.swpf-sale-group {
+    display: block;
+    margin: 16px 0 10px;
+    color: var(--swpf-sale-muted);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+/* Two-handle price slider; the top handle slides down by the discount */
+.swpf-sale-range {
+    position: relative;
+    height: 4px;
+    margin: 0 7px;
+    border-radius: 2px;
+    background: var(--swpf-sale-line);
+}
+
+.swpf-sale-range-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: calc(100% - var(--swpf-off) * 1%);
+    border-radius: 2px;
+    background: var(--swpf-sale-accent);
+    animation: swpf-sale-slide 1.2s cubic-bezier(.3, .8, .3, 1) .3s both;
+}
+
+.swpf-sale-range-knob {
+    position: absolute;
+    top: 50%;
+    width: 14px;
+    height: 14px;
+    margin: -7px 0 0 -7px;
+    border: 2px solid var(--swpf-sale-accent);
+    border-radius: 50%;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+.swpf-sale-range-knob.is-min {
+    left: 0;
+}
+
+.swpf-sale-range-knob.is-max {
+    left: calc(100% - var(--swpf-off) * 1%);
+    animation: swpf-sale-knob 1.2s cubic-bezier(.3, .8, .3, 1) .3s both;
+}
+
+@keyframes swpf-sale-slide {
+    from {
+        width: 100%;
+    }
+}
+
+@keyframes swpf-sale-knob {
+    from {
+        left: 100%;
+    }
+}
+
+.swpf-sale-range-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    color: var(--swpf-sale-muted);
+    font-size: 11px;
+}
+
+.swpf-sale-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.swpf-sale-box {
+    position: relative;
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    background: var(--swpf-sale-accent);
+}
+
+.swpf-sale-box:after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 2px;
+    width: 4px;
+    height: 8px;
+    border: solid #fff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Shop results */
+.swpf-sale-results {
+    min-width: 0;
+    padding: 18px 22px 22px;
+}
+
+.swpf-sale-results-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+    color: var(--swpf-sale-muted);
+    font-size: 12px;
+}
+
+.swpf-sale-sort {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 6px 4px 10px;
+    border: 1px solid var(--swpf-sale-line);
+    border-radius: 6px;
+    color: var(--swpf-sale-ink);
+}
+
+.swpf-sale-sort .dashicons {
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+}
+
+.swpf-sale-product {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 22px;
+    animation: swpf-sale-in .5s ease 1.1s both;
+}
+
+@keyframes swpf-sale-in {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+}
+
+.swpf-sale-thumb {
+    position: relative;
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    border: 1px solid var(--swpf-sale-line);
+    border-radius: 8px;
+    background: linear-gradient(145deg, color-mix(in srgb, var(--swpf-sale-accent) 12%, #fff), #fff 70%);
+    color: var(--swpf-sale-accent);
+}
+
+.swpf-sale-thumb > .dashicons {
+    width: 56px;
+    height: 56px;
+    font-size: 56px;
+}
+
+/* WooCommerce's round sale bubble */
+.swpf-sale-onsale {
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: var(--swpf-sale-hot);
+    color: var(--swpf-sale-hot-text);
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .15);
+}
+
+.swpf-sale-info h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.swpf-sale-price {
+    margin: 0 0 10px;
+    font-size: 14px;
+}
+
+.swpf-sale-price del {
+    color: var(--swpf-sale-muted);
+}
+
+.swpf-sale-price ins {
+    margin-left: 4px;
+    color: var(--swpf-sale-hot);
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.swpf-sale-info ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px 16px;
+    margin: 0 0 14px;
+}
+
+.swpf-sale-info li {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin: 0;
+}
+
+.swpf-sale-info li .dashicons {
+    color: #2e9e5b;
+}
+
+.swpf-sale-card .swpf-sale-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border-radius: 6px;
+    background: var(--swpf-sale-accent);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.swpf-sale-card .swpf-sale-cta:hover,
+.swpf-sale-card .swpf-sale-cta:focus {
+    background: color-mix(in srgb, var(--swpf-sale-accent) 85%, #000);
+    color: #fff;
+}
+
+.swpf-sale-card .swpf-sale-cta:focus-visible {
+    outline: 2px solid var(--swpf-sale-accent);
+    outline-offset: 2px;
+}
+
+.swpf-sale-note {
+    display: block;
+    margin-top: 8px;
+    color: var(--swpf-sale-muted);
+    font-size: 12px;
+}
+
+@media (max-width: 960px) {
+    .swpf-sale-body {
+        grid-template-columns: 1fr;
+    }
+
+    .swpf-sale-filters {
+        border-right: 0;
+        border-bottom: 1px solid var(--swpf-sale-line);
+    }
+}
+
+@media (max-width: 600px) {
+    .swpf-sale-product {
+        grid-template-columns: 1fr;
+    }
+
+    .swpf-sale-thumb {
+        max-width: 120px;
+    }
+
+    .swpf-sale-info ul {
+        grid-template-columns: 1fr;
+    }
+
+    .swpf-sale-results {
+        padding: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .swpf-sale-card *,
+    .swpf-sale-card *:after {
+        animation: none !important;
+    }
+}

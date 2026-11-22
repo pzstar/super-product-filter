@@ -32,6 +32,7 @@ wp_nonce_field('swpf-settings-nonce', 'swpf_settings_nonce');
 
     <div class="swpf-settings-footer">
         <a href="https://1.envato.market/eK5yrQ" target="_blank" class="button button-primary swpf-upgrade-to-pro"><?php echo esc_html__('Upgrade to Pro', 'super-product-filter'); ?></a>
+        <?php do_action('swpf_after_upgrade_button'); ?>
         <button type="submit" class="button button-primary"><?php echo esc_html__('Save Settings', 'super-product-filter'); ?></button>
     </div>
 </div>

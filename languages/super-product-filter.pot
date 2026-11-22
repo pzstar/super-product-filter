@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Super Product Filter for WooCommerce 1.0.9\n"
+"Project-Id-Version: Super Product Filter for WooCommerce 2.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/super-product-filter\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-25T10:15:16+00:00\n"
+"POT-Creation-Date: 2026-11-22T11:41:24+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: super-product-filter\n"
@@ -39,56 +39,65 @@ msgstr ""
 msgid "https://hashthemes.com"
 msgstr ""
 
-#: admin/class-super-product-filter-admin.php:155
-msgid "Documentation"
+#: admin/class-super-product-filter-admin.php:96
+msgid "Preview"
 msgstr ""
 
-#: admin/class-super-product-filter-admin.php:156
+#: admin/class-super-product-filter-admin.php:97
+msgid "Almost before we knew it, we had left the ground."
+msgstr ""
+
+#: admin/class-super-product-filter-admin.php:157
 msgid "Upgrade To PRO"
 msgstr ""
 
-#: admin/class-super-product-filter-admin.php:246
-#: public/inc/filter/render/init.php:537
+#: admin/class-super-product-filter-admin.php:165
+msgid "Documentation"
+msgstr ""
+
+#: admin/class-super-product-filter-admin.php:255
+#: public/inc/filter/render/init.php:554
 msgid "Type to filter"
 msgstr ""
 
-#: admin/class-super-product-filter-admin.php:295
-#: admin/inc/google-fonts-list.php:178
-#: admin/inc/google-fonts-list.php:188
+#: admin/class-super-product-filter-admin.php:304
+#: admin/inc/data/google-fonts-list.php:178
+#: admin/inc/data/google-fonts-list.php:188
+#: admin/inc/preset/panels/design.php:149
+#: admin/inc/preset/panels/design.php:259
 msgid "Default"
 msgstr ""
 
-#: admin/class-super-product-filter-admin.php:296
+#: admin/class-super-product-filter-admin.php:305
 msgid "Latest"
 msgstr ""
 
-#: admin/class-super-product-filter-admin.php:297
+#: admin/class-super-product-filter-admin.php:306
 msgid "Oldest"
 msgstr ""
 
-#: admin/class-super-product-filter-admin.php:298
+#: admin/class-super-product-filter-admin.php:307
 msgid "Price: Low to High"
 msgstr ""
 
-#: admin/class-super-product-filter-admin.php:299
+#: admin/class-super-product-filter-admin.php:308
 msgid "Price: High to Low"
 msgstr ""
 
-#: admin/class-super-product-filter-admin.php:300
+#: admin/class-super-product-filter-admin.php:309
 msgid "Title: A to Z"
 msgstr ""
 
-#: admin/class-super-product-filter-admin.php:301
+#: admin/class-super-product-filter-admin.php:310
 msgid "Title: Z to A"
 msgstr ""
 
-#: admin/class-super-product-filter-admin.php:302
+#: admin/class-super-product-filter-admin.php:311
 msgid "Random"
 msgstr ""
 
 #: admin/inc/block.php:41
 #: admin/inc/block.php:76
-#: admin/inc/cpt/metabox/init.php:28
 #: admin/inc/elementor/widgets/swpf-product-filter.php:20
 #: admin/inc/elementor/widgets/swpf-product-filter.php:36
 msgid "Super Product Filter"
@@ -118,285 +127,96 @@ msgstr ""
 msgid "Filter"
 msgstr ""
 
-#: admin/inc/cpt/init.php:31
-msgctxt "post type general name"
-msgid "Super Product Filter"
+#: admin/inc/builder/init.php:80
+#: admin/inc/builder/init.php:81
+msgid "Edit Filter"
 msgstr ""
 
-#: admin/inc/cpt/init.php:32
-msgctxt "post type singular name"
-msgid "Super Product Filter"
+#: admin/inc/builder/init.php:190
+#: admin/inc/builder/init.php:299
+msgid "Saved"
 msgstr ""
 
-#: admin/inc/cpt/init.php:33
-msgctxt "admin menu"
-msgid "Super Product Filter"
+#: admin/inc/builder/init.php:191
+msgid "Unsaved changes"
 msgstr ""
 
-#: admin/inc/cpt/init.php:34
-msgctxt "add new on admin bar"
-msgid "Super Product Filter"
+#: admin/inc/builder/init.php:192
+msgid "Saving"
 msgstr ""
 
-#: admin/inc/cpt/init.php:35
-msgctxt "Super Product Filter"
-msgid "Add New"
+#: admin/inc/builder/init.php:193
+#: admin/inc/builder/init.php:298
+msgid "Not saved yet"
 msgstr ""
 
-#: admin/inc/cpt/init.php:36
+#: admin/inc/builder/init.php:194
+msgid "Could not save. Please try again."
+msgstr ""
+
+#: admin/inc/builder/init.php:195
+msgid "This filter has unsaved changes."
+msgstr ""
+
+#: admin/inc/builder/init.php:196
+#: admin/inc/builder/init.php:313
+msgid "Move to Trash"
+msgstr ""
+
+#: admin/inc/builder/init.php:229
+#: admin/inc/builder/init.php:356
+msgid "You are not allowed to edit filters."
+msgstr ""
+
+#: admin/inc/builder/init.php:235
+msgid "That filter no longer exists."
+msgstr ""
+
+#: admin/inc/builder/init.php:249
+#: admin/inc/preset/init.php:36
 msgid "Add New Filter"
 msgstr ""
 
-#: admin/inc/cpt/init.php:37
-msgid "New Filter Preset"
+#. translators: %s: the filter being edited.
+#: admin/inc/builder/init.php:252
+msgid "Edit Filter: %s"
 msgstr ""
 
-#: admin/inc/cpt/init.php:38
-msgid "Edit Filter Preset"
+#: admin/inc/builder/init.php:260
+#: admin/inc/builder/init.php:452
+msgid "Filter saved."
 msgstr ""
 
-#: admin/inc/cpt/init.php:39
-msgid "View Filter Preset"
+#: admin/inc/builder/init.php:272
+#: admin/inc/preset/panels.php:45
+msgid "Filters"
 msgstr ""
 
-#: admin/inc/cpt/init.php:40
-msgid "All Filter Preset"
+#: admin/inc/builder/init.php:284
+#: admin/inc/builder/init.php:287
+msgid "Filter name"
 msgstr ""
 
-#: admin/inc/cpt/init.php:41
-msgid "Search Filter Preset"
+#: admin/inc/builder/init.php:363
+msgid "Untitled Filter"
 msgstr ""
 
-#: admin/inc/cpt/init.php:42
-msgid "Parent Filter Preset"
+#: admin/inc/builder/init.php:368
+msgid "You are not allowed to edit this filter."
 msgstr ""
 
-#: admin/inc/cpt/init.php:43
-msgid "No Filter Preset found."
+#: admin/inc/builder/init.php:495
+msgid "This filter has more settings than the server accepts in one request, so it was not saved. Ask your host to raise the PHP setting max_input_vars, or enable JavaScript, which sends the settings in a form that is not affected by it."
 msgstr ""
 
-#: admin/inc/cpt/init.php:44
-msgid "No Filter Preset found in Trash."
+#: admin/inc/builder/init.php:496
+msgid "Filter not saved"
 msgstr ""
 
-#: admin/inc/cpt/init.php:49
-msgid "Description"
-msgstr ""
-
-#: admin/inc/cpt/init.php:87
-msgid "Shortcodes"
-msgstr ""
-
-#: admin/inc/cpt/init.php:88
-msgid "Template Include"
-msgstr ""
-
-#: admin/inc/cpt/init.php:90
-msgid "Date"
-msgstr ""
-
-#: admin/inc/cpt/init.php:110
-#: admin/inc/cpt/metabox/settings.php:22
-#: admin/inc/general/init.php:17
-msgid "Settings"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:8
-msgid "Show Only (Categories)"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:38
-msgid "Displays only the products that belong to the selected category when filtering. Leave blank to include all categories."
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/appearance.php:41
-#: admin/inc/cpt/metabox/boxes/appearance.php:59
-#: admin/inc/cpt/metabox/boxes/appearance.php:86
-#: admin/inc/cpt/metabox/boxes/appearance.php:182
-msgid "Find in detail %1$shere%2$s"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:48
-msgid "Auto Submit"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:52
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:91
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:101
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:106
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:111
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:190
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:205
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:215
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:225
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:232
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:254
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:264
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:274
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:279
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:296
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:306
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:311
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:323
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:340
-msgid "No"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:53
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:17
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:22
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:23
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:27
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:28
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:42
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:43
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:47
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:48
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:52
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:53
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:62
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:63
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:69
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:92
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:102
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:107
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:112
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:165
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:166
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:170
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:171
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:191
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:206
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:216
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:226
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:233
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:244
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:245
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:255
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:265
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:275
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:280
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:297
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:307
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:318
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:324
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:336
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:341
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:347
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:354
-msgid "Yes"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:57
-msgid "Instant filtering on selection, no submit button required."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:66
-msgid "Submit Button Text"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:75
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:416
-msgid "Logic Operator"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:78
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:419
-msgid "AND"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:79
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:420
-msgid "OR"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:82
-msgid "AND refers all the fiters should be matched."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:83
-msgid "OR refers if any one of the fiter is matched."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:93
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:429
-#: admin/inc/cpt/metabox/init.php:83
-msgid "Order By"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:111
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:331
-msgid "Advanced"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:113
-msgid "These are only needed when the filter cannot work out where your theme puts the product list. Leave them empty unless filtering is not updating part of the page."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:116
-msgid "Products Wrapper Selector Class"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:118
-#: admin/inc/cpt/metabox/boxes/appearance.php:126
-#: admin/inc/cpt/metabox/boxes/appearance.php:134
-msgid "Detected automatically"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:119
-msgid "The selector wrapping the product list. Leave empty to detect it automatically."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:124
-msgid "Products Count Div Selector Class"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:127
-msgid "The selector wrapping the result count. Leave empty to detect it automatically."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:132
-msgid "Products Pagination Div Selector Class"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:135
-msgid "The selector wrapping the pagination. Leave empty to detect it automatically."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:144
-msgid "Product Columns and Rows"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/appearance.php:149
-msgid "Set these under %1$sAppearance > Customize > WooCommerce > Product Catalog%2$s. A product list added by a shortcode or a page builder uses its own columns and limit instead."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:157
-msgid "Scroll to Top After Filtering"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:165
-msgid "Automatically scrolls the page to the top after filters are applied."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:170
-msgid "Show/Hide Each Filter"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:180
-msgid "Open/Close each filter by clicking on button."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:191
-msgid "Preloaders"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/appearance.php:194
+#: admin/inc/data/google-fonts-list.php:179
+#: admin/inc/data/google-fonts-list.php:189
 #: admin/inc/elementor/widgets/swpf-product-filter.php:70
-#: admin/inc/google-fonts-list.php:179
-#: admin/inc/google-fonts-list.php:189
+#: admin/inc/preset/panels/appearance.php:190
 #: public/inc/filter/fields/order-by.php:29
 #: public/inc/filter/html-types/dropdown.php:19
 #: public/inc/filter/html-types/dropdown.php:151
@@ -406,1049 +226,54 @@ msgstr ""
 msgid "None"
 msgstr ""
 
-#: admin/inc/cpt/metabox/boxes/appearance.php:195
-msgid "Preloader 1"
+#: admin/inc/data/google-fonts-list.php:180
+msgid "Uppercase"
 msgstr ""
 
-#: admin/inc/cpt/metabox/boxes/appearance.php:196
-msgid "Preloader 2"
+#: admin/inc/data/google-fonts-list.php:181
+msgid "Lowercase"
 msgstr ""
 
-#: admin/inc/cpt/metabox/boxes/appearance.php:197
-msgid "Preloader 3"
+#: admin/inc/data/google-fonts-list.php:182
+msgid "Capitalize"
 msgstr ""
 
-#: admin/inc/cpt/metabox/boxes/design.php:16
-#: admin/inc/cpt/metabox/boxes/design.php:34
-msgid "Filter Box"
+#: admin/inc/data/google-fonts-list.php:190
+msgid "Underline"
 msgstr ""
 
-#: admin/inc/cpt/metabox/boxes/design.php:17
-msgid "OffCanvas Menu"
+#: admin/inc/data/google-fonts-list.php:191
+msgid "Line-through"
 msgstr ""
 
-#: admin/inc/cpt/metabox/boxes/design.php:18
-msgid "Typography"
+#: admin/inc/data/google-fonts-list.php:192
+msgid "Overline"
 msgstr ""
 
-#: admin/inc/cpt/metabox/boxes/design.php:26
-msgid "Primary Color"
+#. Translators: To add an additional character subset specific to your language, translate this to 'greek', 'cyrillic', 'devanagari' or 'vietnamese'. Do not translate into your own language.
+#: admin/inc/data/google-fonts-list.php:289
+msgctxt "Add new subset (greek, cyrillic, devanagari, vietnamese)"
+msgid "no-subset"
 msgstr ""
 
-#: admin/inc/cpt/metabox/boxes/design.php:38
-#: admin/inc/cpt/metabox/boxes/design.php:52
-msgid "Text Color"
+#: admin/inc/data/icon-manager.php:28
+msgid "Font Awesome Icon"
 msgstr ""
 
-#: admin/inc/cpt/metabox/boxes/design.php:48
-msgid "Filter Box Heading"
+#: admin/inc/data/icon-manager.php:36
+msgid "MaterialDesign"
 msgstr ""
 
-#: admin/inc/cpt/metabox/boxes/design.php:60
-msgid "Bottom Margin"
+#: admin/inc/data/icon-manager.php:44
+msgid "Icofont"
 msgstr ""
 
-#: admin/inc/cpt/metabox/boxes/design.php:72
-msgid "Spacing Between Filters"
+#: admin/inc/data/icon-manager.php:52
+msgid "Elegant Icon"
 msgstr ""
 
-#: admin/inc/cpt/metabox/boxes/design.php:82
-msgid "Item Spacing"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:92
-msgid "Max Height of Filter"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:98
-msgid "Set 0 for auto height."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:99
-msgid "A scroll bar will appear if the height of the filter exceed Max Height."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:106
-msgid "Heading Typography"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:109
-#: admin/inc/cpt/metabox/boxes/design.php:220
-msgid "Font Family"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:140
-#: admin/inc/cpt/metabox/boxes/design.php:247
-msgid "Font Style"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:158
-#: admin/inc/cpt/metabox/boxes/design.php:268
-msgid "Text Transform"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:171
-msgid "Text Decoration"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:184
-#: admin/inc/cpt/metabox/boxes/design.php:289
-msgid "Line Height"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:194
-#: admin/inc/cpt/metabox/boxes/design.php:299
-msgid "Letter Spacing"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:204
-#: admin/inc/cpt/metabox/boxes/design.php:309
-msgid "Font Size"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:217
-msgid "Content Typography"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:321
-msgid "Trigger Button"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:324
-msgid "Button Type"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:327
-msgid "Don't Display"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:328
-msgid "Font Icon"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:334
-msgid "Button Shape"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:337
-msgid "Square"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:338
-msgid "Round"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:339
-msgid "Rounded Square"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:340
-msgid "Animating Blob"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:346
-msgid "Predefined Icon Style"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:349
-msgid "Style 1"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:350
-msgid "Style 2"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:351
-msgid "Style 3"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:352
-msgid "Style 4"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:353
-msgid "Style 5"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:354
-msgid "Style 6"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:355
-msgid "Style 7"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:356
-msgid "Style 8"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:357
-msgid "Style 9"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:358
-msgid "Style 10"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:359
-msgid "Style 11"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:360
-msgid "Style 12"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:361
-msgid "Style 13"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:362
-msgid "Style 14"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:363
-msgid "Style 15"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:364
-msgid "Style 16"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:372
-msgid "Choose Open Trigger Icon"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:383
-msgid "Choose Close Trigger Icon"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:396
-msgid "Trigger Button Position"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:399
-msgid "Top Left"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:400
-msgid "Top Middle"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:401
-msgid "Top Right"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:402
-msgid "Bottom Left"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:403
-msgid "Bottom Middle"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:404
-msgid "Bottom Right"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:405
-msgid "Middle Left"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:406
-msgid "Middle Right"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:414
-msgid "Offset from Top"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:421
-msgid "Offset from Bottom"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:428
-msgid "Offset from Left"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:435
-msgid "Offset from Right"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:446
-msgid "Trigger Button Size"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:449
-msgid "Button Size"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:456
-msgid "Icon Size"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:467
-msgid "Trigger Button Colors"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:470
-msgid "Background Color"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:477
-msgid "Background Color (Hover)"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:484
-msgid "Icon Color"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:491
-msgid "Icon Color (Hover)"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:500
-msgid "OffCanvas Panel Trigger Class"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:504
-msgid "You can use the above class name to trigger the OffCanvas Panel with any link, icon or button."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:511
-msgid "OffCanvas Panel"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:512
-msgid "Panel Position"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:515
-msgid "Left"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:519
-msgid "Right"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:525
-msgid "Panel Width"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:537
-msgid "Panel Background Color"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:544
-msgid "Show Scroll Bar"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:557
-msgid "Scroll Bar Width"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:569
-msgid "Drag Rail Color"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/design.php:576
-msgid "Drag Bar Color"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/display.php:9
-#: admin/inc/cpt/metabox/boxes/shortcode-settings.php:10
-msgid "Shortcode"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/display.php:19
-msgid "Convert Filters to OffCanvas (Responsive)"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/display.php:25
-msgid "Switches filters to an OffCanvas layout when the screen width drops below the specified value."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:9
-msgid "Feature"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:10
-msgid "Free Version"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:11
-msgid "Pro Version"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:16
-msgid "AJAX Filtering"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:18
-msgid "Enhanced & Faster"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:21
-msgid "Category Filter"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:26
-msgid "Tag Filter"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:31
-msgid "Attribute Filters"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:32
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:37
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:79
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:118
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:123
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:128
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:133
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:138
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:143
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:148
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:153
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:158
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:200
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:237
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:330
-msgid "Basic"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:33
-msgid "Advanced Styles"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:36
-msgid "Price Range Slider"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:38
-msgid "7 Slider Styles"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:41
-msgid "Rating Filter"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:46
-msgid "Stock Status Filter"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:51
-msgid "Sale Filter"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:59
-msgid "Show Product Count %1$sDemo%2$s"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:68
-msgid "Filter Logic (AND/OR)"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:70
-msgid "Advanced Control"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:76
-msgid "Show/Hide Empty Terms %1$sDemo%2$s"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:80
-msgid "Advanced Options"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:88
-msgid "Conditional Filters %1$sDemo%2$s"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:98
-msgid "Step-by-Step Filtering %1$sDemo%2$s"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:105
-msgid "ACF / Custom Field Support"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:110
-msgid "Variation Image Support"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:117
-msgid "Checkbox Styles"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:119
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:124
-msgid "11 Styles"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:122
-msgid "Radio Styles"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:127
-msgid "Price Slider Styles"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:129
-msgid "7 Styles"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:132
-msgid "Button Filter Skins"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:134
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:139
-msgid "5 Styles"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:137
-msgid "Toggle Styles"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:142
-msgid "Dropdown Styles"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:144
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:149
-msgid "Multiple Advanced Styles"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:147
-msgid "Multi Select Skins"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:152
-msgid "Color Swatches"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:154
-msgid "Enhanced Layout Options"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:157
-msgid "Image Swatches"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:159
-msgid "More Layout Options"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:164
-msgid "Shortcode Support"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:169
-msgid "Widget Support"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:177
-msgid "Filter Placement %1$sDemo%2$s"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:180
-msgid "Sidebar / Inline"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:181
-msgid "Off-Canvas, Header, Advanced Positions"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:187
-msgid "Off-Canvas Filters %1$sDemo%2$s"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:197
-msgid "Auto Apply Filters %1$sDemo%2$s"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:201
-msgid "Advanced Auto-Apply"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:204
-msgid "Multi-column Layout"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:212
-msgid "Open/Close Filters %1$sDemo%2$s"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:222
-msgid "Fixed Height Filters %1$sDemo%2$s"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:231
-msgid "Drag & Drop Filter Ordering"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:236
-msgid "Custom Product Selector"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:238
-msgid "Fully Customizable"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:243
-msgid "Basic Pagination"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:251
-msgid "AJAX Pagination %1$sDemo%2$s"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:261
-msgid "Load More Button %1$sDemo%2$s"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:271
-msgid "Infinite Scroll %1$sDemo%2$s"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:278
-msgid "Scroll to Top After Filter"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:283
-msgid "Preloader Styles"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:284
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:335
-msgid "Limited"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:285
-msgid "16 Styles"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:293
-msgid "Shop Builder %1$sDemo%2$s"
-msgstr ""
-
-#. translators: 1: Link open, 2: Link close
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:303
-msgid "Custom Shop Layout %1$sDemo%2$s"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:310
-msgid "Product Grid Control"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:312
-msgid "Full Control"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:317
-msgid "Responsive Layout"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:319
-msgid "Better Mobile UX"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:322
-msgid "Mobile Off-Canvas"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:329
-msgid "Styling Options"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:334
-msgid "Custom CSS Field"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:339
-msgid "Google Fonts Optimization"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:346
-msgid "Import / Export"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:348
-msgid "Advanced Export"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:353
-msgid "Page Builder Support"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:355
-msgid "Enhanced"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:358
-msgid "Theme Compatibility"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:359
-msgid "Good"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:360
-msgid "Enhanced With Custom Selectors"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:365
-msgid "Performance"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:366
-msgid "Lightweight"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:367
-msgid "Fully Optimized UX"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:372
-msgid "Support"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:373
-msgid "Community Support"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:374
-msgid "Premium Support"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:378
-#: admin/inc/cpt/metabox/init.php:85
-#: public/inc/filter/fields/price.php:48
-#: public/inc/filter/render/active-filter-items.php:15
-msgid "Price"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:379
-msgid "FREE"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:380
-msgid "Paid"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:385
-msgid "Detail Comparison"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/free-vs-pro.php:386
-msgid "Buy Now"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/import-export.php:6
-msgid "Import/Export Settings"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/import-export.php:10
-msgid "Export Settings"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/import-export.php:17
-msgid "Export Filter Settings"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/import-export.php:19
-msgid "Settings in Filters Tab is not exported. Settings Tab, Display Setting Tab, Designs Tab, and Custom Code Tab are exported."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/import-export.php:24
-msgid "Import Settings"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/import-export.php:38
-msgid "Choose an json file or drag it here"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/import-export.php:42
-msgid "Import"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/shortcode-settings.php:6
-msgid "Get Shortcode"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:33
-msgid "Filters to Display"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:38
-msgid "Enable/Disable the filters. Click on the title to highlight the filter."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:41
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:179
-msgid "Sorting"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:53
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:203
-#: admin/inc/cpt/metabox/init.php:84
-#: public/inc/filter/html-types/multiselect.php:59
-msgid "Search"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:65
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:155
-msgid "Price Range"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:77
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:227
-#: admin/inc/cpt/metabox/init.php:86
-msgid "Reviews"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:89
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:251
-#: admin/inc/cpt/metabox/init.php:87
-msgid "Ratings"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:101
-#: admin/inc/cpt/metabox/init.php:88
-#: public/inc/filter/render/active-filter-items.php:185
-msgid "On Sale"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:113
-#: admin/inc/cpt/metabox/init.php:89
-#: public/inc/filter/render/active-filter-items.php:199
-msgid "In Stock"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:166
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:190
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:214
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:238
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:262
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:286
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:310
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:336
-msgid "Title"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:275
-#: public/inc/filter/render/active-filter-items.php:181
-msgid "On Sale Products"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:299
-msgid "In Stock Products"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:345
-msgid "Show Product Count"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:357
-msgid "Hide Term Name"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:369
-msgid "Display Type"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:372
-msgid "Radio"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:373
-msgid "Checkbox"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:374
-msgid "Dropdown"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:375
-msgid "Multi Select"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:376
-msgid "Button"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:377
-msgid "Toggle"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:378
-#: admin/inc/cpt/metabox/init.php:795
-msgid "Color"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:379
-msgid "Image"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:383
-msgid "Click on the \"Configure Term Options\" Button to configure Color."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:386
-msgid "Click on the \"Configure Term Options\" Button to configure Image."
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:391
-msgid "Placeholder Text"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:432
-msgid "ID"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:433
-msgid "Name"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:434
-msgid "Count"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:435
-msgid "Name (Numeric)"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:441
-msgid "Order Type"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:444
-msgid "Ascending"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:445
-msgid "Descending"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:457
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:523
-msgid "Display Option"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:460
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:526
-msgid "Display All"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:461
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:527
-msgid "Include"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:462
-msgid "Exclude"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:468
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:533
-msgid "Include Terms"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:484
-msgid "Exclude Terms"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:504
-msgid "Indent Category"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:555
-msgid "Field Orientation"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:558
-msgid "Vertical"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:559
-msgid "Horizontal"
-msgstr ""
-
-#: admin/inc/cpt/metabox/boxes/swpf-filters.php:568
-msgid "Configure Term Options"
-msgstr ""
-
-#: admin/inc/cpt/metabox/init.php:94
-#: public/inc/filter/render/filter.php:222
-msgid "Apply"
-msgstr ""
-
-#: admin/inc/cpt/metabox/init.php:790
-msgid "Term Name"
-msgstr ""
-
-#: admin/inc/cpt/metabox/init.php:800
-msgid "Upload Custom Image"
-msgstr ""
-
-#: admin/inc/cpt/metabox/init.php:816
-msgid "Remove"
-msgstr ""
-
-#: admin/inc/cpt/metabox/init.php:817
-msgid "Upload"
-msgstr ""
-
-#: admin/inc/cpt/metabox/init.php:829
-msgid "Sorry, Currently there are no any terms available."
-msgstr ""
-
-#: admin/inc/cpt/metabox/init.php:836
-msgid "Please save the settings for any changes."
-msgstr ""
-
-#: admin/inc/cpt/metabox/init.php:837
-#: admin/inc/cpt/metabox/settings.php:42
-#: admin/inc/general/settings.php:53
-msgid "Save Settings"
-msgstr ""
-
-#: admin/inc/cpt/metabox/settings.php:21
-msgid "Filters"
-msgstr ""
-
-#: admin/inc/cpt/metabox/settings.php:23
-msgid "Display Settings"
-msgstr ""
-
-#: admin/inc/cpt/metabox/settings.php:24
-msgid "Designs"
-msgstr ""
-
-#: admin/inc/cpt/metabox/settings.php:25
-msgid "Import/Export"
-msgstr ""
-
-#: admin/inc/cpt/metabox/settings.php:26
-msgid "Free Vs Pro"
-msgstr ""
-
-#: admin/inc/cpt/metabox/settings.php:41
-msgid "Upgrade to Pro"
+#: admin/inc/data/icon-manager.php:60
+msgid "Essential Icon"
 msgstr ""
 
 #: admin/inc/elementor/loader.php:24
@@ -1467,110 +292,1833 @@ msgstr ""
 msgid "here"
 msgstr ""
 
+#: admin/inc/general/init.php:17
+#: admin/inc/preset/init.php:110
+#: admin/inc/preset/panels.php:49
+msgid "Settings"
+msgstr ""
+
 #: admin/inc/general/init.php:35
 msgid "Settings Saved!"
 msgstr ""
 
-#: admin/inc/general/settings.php:18
+#: admin/inc/general/settings.php:25
 msgid "General Settings"
 msgstr ""
 
-#: admin/inc/general/settings.php:23
+#: admin/inc/general/settings.php:32
 msgid "Load Google Fonts Locally"
 msgstr ""
 
-#: admin/inc/general/settings.php:25
+#: admin/inc/general/settings.php:33
 msgid "Google Fonts must be loaded locally to meet GDPR standards. If your website does not need to comply with GDPR, you can turn this option off. Keep in mind that hosting multiple Google Fonts locally may slightly slow down your website."
 msgstr ""
 
-#: admin/inc/general/settings.php:31
+#: admin/inc/general/settings.php:45
 msgid "Keep Filtered Results Out of Search Engines"
 msgstr ""
 
-#: admin/inc/general/settings.php:33
+#: admin/inc/general/settings.php:46
 msgid "Filtered views show products that already have their own category and product pages. Letting search engines index every combination of filters creates near duplicate pages and uses up the crawl budget your real pages need. With this on, a filtered view is marked \"noindex, follow\", so it stays out of search results while links on the page are still followed. Recommended for most stores."
 msgstr ""
 
-#: admin/inc/general/settings.php:39
+#: admin/inc/general/settings.php:58
 msgid "Theme Compatibility Mode"
 msgstr ""
 
-#: admin/inc/general/settings.php:41
+#: admin/inc/general/settings.php:59
 msgid "Turn this on if your products look wrong after filtering. Normally the filter rebuilds the product list using WooCommerce's default templates, which does not match themes and page builders that render their own product cards. In this mode the filtered page is requested from your site instead, so products come back in exactly the markup your theme already uses. It is slightly slower because the whole page is rendered, so leave it off unless you need it. This applies to shop and category pages, where the filter drives the product list. A loop added by a shortcode or a page builder widget runs its own query, so those keep using the standard method."
 msgstr ""
 
-#: admin/inc/general/settings.php:47
+#: admin/inc/general/settings.php:71
 msgid "Delete All Data on Uninstall"
 msgstr ""
 
-#: admin/inc/general/settings.php:49
+#: admin/inc/general/settings.php:72
 msgid "Removes every filter and setting this plugin created when you delete it from the Plugins screen. This cannot be undone, and deactivating alone never removes anything. Leave this off if you might reinstall later or are only moving to another server, and your filters will still be here."
 msgstr ""
 
-#: admin/inc/google-fonts-list.php:180
-msgid "Uppercase"
+#: admin/inc/general/settings.php:83
+#: admin/inc/preset/panels.php:886
+#: admin/inc/preset/panels/wrapper.php:36
+msgid "Save Settings"
 msgstr ""
 
-#: admin/inc/google-fonts-list.php:181
-msgid "Lowercase"
-msgstr ""
-
-#: admin/inc/google-fonts-list.php:182
-msgid "Capitalize"
-msgstr ""
-
-#: admin/inc/google-fonts-list.php:190
-msgid "Underline"
-msgstr ""
-
-#: admin/inc/google-fonts-list.php:191
-msgid "Line-through"
-msgstr ""
-
-#: admin/inc/google-fonts-list.php:192
-msgid "Overline"
-msgstr ""
-
-#. Translators: To add an additional character subset specific to your language, translate this to 'greek', 'cyrillic', 'devanagari' or 'vietnamese'. Do not translate into your own language.
-#: admin/inc/google-fonts-list.php:289
-msgctxt "Add new subset (greek, cyrillic, devanagari, vietnamese)"
-msgid "no-subset"
-msgstr ""
-
-#: admin/inc/icon-manager.php:28
-msgid "Font Awesome Icon"
-msgstr ""
-
-#: admin/inc/icon-manager.php:36
-msgid "MaterialDesign"
-msgstr ""
-
-#: admin/inc/icon-manager.php:44
-msgid "Icofont"
-msgstr ""
-
-#: admin/inc/icon-manager.php:52
-msgid "Elegant Icon"
-msgstr ""
-
-#: admin/inc/icon-manager.php:60
-msgid "Essential Icon"
-msgstr ""
-
-#: admin/inc/import-export/init.php:54
+#: admin/inc/import-export/init.php:55
 msgid "Please update post before you export"
 msgstr ""
 
-#: admin/inc/import-export/init.php:77
+#: admin/inc/import-export/init.php:78
 msgid "Please upload a valid .json file"
 msgstr ""
 
-#: admin/inc/import-export/init.php:83
+#: admin/inc/import-export/init.php:84
 msgid "Please upload a file to import"
 msgstr ""
 
-#: admin/inc/import-export/init.php:102
+#: admin/inc/import-export/init.php:103
 msgid "Please update post before you import"
+msgstr ""
+
+#: admin/inc/preset/init.php:31
+msgctxt "post type general name"
+msgid "Super Product Filter"
+msgstr ""
+
+#: admin/inc/preset/init.php:32
+msgctxt "post type singular name"
+msgid "Super Product Filter"
+msgstr ""
+
+#: admin/inc/preset/init.php:33
+msgctxt "admin menu"
+msgid "Super Product Filter"
+msgstr ""
+
+#: admin/inc/preset/init.php:34
+msgctxt "add new on admin bar"
+msgid "Super Product Filter"
+msgstr ""
+
+#: admin/inc/preset/init.php:35
+msgctxt "Super Product Filter"
+msgid "Add New"
+msgstr ""
+
+#: admin/inc/preset/init.php:37
+msgid "New Filter Preset"
+msgstr ""
+
+#: admin/inc/preset/init.php:38
+msgid "Edit Filter Preset"
+msgstr ""
+
+#: admin/inc/preset/init.php:39
+msgid "View Filter Preset"
+msgstr ""
+
+#: admin/inc/preset/init.php:40
+msgid "All Filters"
+msgstr ""
+
+#: admin/inc/preset/init.php:41
+msgid "Search Filters"
+msgstr ""
+
+#: admin/inc/preset/init.php:42
+msgid "Parent Filter Preset"
+msgstr ""
+
+#: admin/inc/preset/init.php:43
+msgid "No filters found."
+msgstr ""
+
+#: admin/inc/preset/init.php:44
+msgid "No filters found in Trash."
+msgstr ""
+
+#: admin/inc/preset/init.php:49
+msgid "Description"
+msgstr ""
+
+#: admin/inc/preset/init.php:87
+msgid "Shortcodes"
+msgstr ""
+
+#: admin/inc/preset/init.php:88
+msgid "Template Include"
+msgstr ""
+
+#: admin/inc/preset/init.php:90
+msgid "Date"
+msgstr ""
+
+#: admin/inc/preset/panels.php:53
+msgid "Display Settings"
+msgstr ""
+
+#: admin/inc/preset/panels.php:57
+msgid "Designs"
+msgstr ""
+
+#: admin/inc/preset/panels.php:61
+msgid "Import/Export"
+msgstr ""
+
+#: admin/inc/preset/panels.php:65
+msgid "Free Vs Pro"
+msgstr ""
+
+#: admin/inc/preset/panels.php:132
+#: admin/inc/preset/panels/appearance.php:93
+#: admin/inc/preset/panels/filters.php:429
+msgid "Order By"
+msgstr ""
+
+#: admin/inc/preset/panels.php:133
+#: admin/inc/preset/panels/filters.php:53
+#: admin/inc/preset/panels/filters.php:203
+#: public/inc/filter/html-types/multiselect.php:5
+msgid "Search"
+msgstr ""
+
+#: admin/inc/preset/panels.php:134
+#: admin/inc/preset/panels/free-vs-pro.php:519
+#: admin/inc/sale.php:177
+#: public/inc/filter/fields/price.php:48
+#: public/inc/filter/render/active-filter-items.php:15
+msgid "Price"
+msgstr ""
+
+#: admin/inc/preset/panels.php:135
+#: admin/inc/preset/panels/filters.php:77
+#: admin/inc/preset/panels/filters.php:227
+msgid "Reviews"
+msgstr ""
+
+#: admin/inc/preset/panels.php:136
+#: admin/inc/preset/panels/filters.php:89
+#: admin/inc/preset/panels/filters.php:251
+msgid "Ratings"
+msgstr ""
+
+#: admin/inc/preset/panels.php:137
+#: admin/inc/preset/panels/filters.php:101
+#: public/inc/filter/render/active-filter-items.php:184
+msgid "On Sale"
+msgstr ""
+
+#: admin/inc/preset/panels.php:138
+#: admin/inc/preset/panels/filters.php:113
+#: public/inc/filter/render/active-filter-items.php:198
+msgid "In Stock"
+msgstr ""
+
+#: admin/inc/preset/panels.php:143
+#: public/inc/filter/render/filter.php:238
+msgid "Apply"
+msgstr ""
+
+#: admin/inc/preset/panels.php:839
+msgid "Term Name"
+msgstr ""
+
+#: admin/inc/preset/panels.php:844
+#: admin/inc/preset/panels/filters.php:378
+msgid "Color"
+msgstr ""
+
+#: admin/inc/preset/panels.php:849
+msgid "Upload Custom Image"
+msgstr ""
+
+#: admin/inc/preset/panels.php:865
+msgid "Remove"
+msgstr ""
+
+#: admin/inc/preset/panels.php:866
+msgid "Upload"
+msgstr ""
+
+#: admin/inc/preset/panels.php:878
+msgid "There are no terms yet."
+msgstr ""
+
+#: admin/inc/preset/panels.php:885
+msgid "Please save the settings for any changes."
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:8
+msgid "Show Only (Categories)"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:38
+msgid "Displays only the products that belong to the selected category when filtering. Leave blank to include all categories."
+msgstr ""
+
+#. translators: 1: Link open, 2: Link close
+#: admin/inc/preset/panels/appearance.php:41
+#: admin/inc/preset/panels/appearance.php:59
+#: admin/inc/preset/panels/appearance.php:86
+#: admin/inc/preset/panels/appearance.php:178
+msgid "Find in detail %1$shere%2$s"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:48
+msgid "Auto Submit"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:52
+#: admin/inc/preset/panels/free-vs-pro.php:177
+#: admin/inc/preset/panels/free-vs-pro.php:186
+#: admin/inc/preset/panels/free-vs-pro.php:193
+#: admin/inc/preset/panels/free-vs-pro.php:200
+#: admin/inc/preset/panels/free-vs-pro.php:216
+#: admin/inc/preset/panels/free-vs-pro.php:224
+#: admin/inc/preset/panels/free-vs-pro.php:232
+#: admin/inc/preset/panels/free-vs-pro.php:248
+#: admin/inc/preset/panels/free-vs-pro.php:255
+#: admin/inc/preset/panels/free-vs-pro.php:271
+#: admin/inc/preset/panels/free-vs-pro.php:295
+#: admin/inc/preset/panels/free-vs-pro.php:375
+#: admin/inc/preset/panels/free-vs-pro.php:413
+#: admin/inc/preset/panels/free-vs-pro.php:421
+#: admin/inc/preset/panels/free-vs-pro.php:445
+#: admin/inc/preset/panels/free-vs-pro.php:453
+#: admin/inc/preset/panels/free-vs-pro.php:461
+#: admin/inc/preset/panels/free-vs-pro.php:484
+msgid "No"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:53
+#: admin/inc/preset/panels/free-vs-pro.php:134
+#: admin/inc/preset/panels/free-vs-pro.php:135
+#: admin/inc/preset/panels/free-vs-pro.php:141
+#: admin/inc/preset/panels/free-vs-pro.php:142
+#: admin/inc/preset/panels/free-vs-pro.php:162
+#: admin/inc/preset/panels/free-vs-pro.php:163
+#: admin/inc/preset/panels/free-vs-pro.php:169
+#: admin/inc/preset/panels/free-vs-pro.php:170
+#: admin/inc/preset/panels/free-vs-pro.php:178
+#: admin/inc/preset/panels/free-vs-pro.php:187
+#: admin/inc/preset/panels/free-vs-pro.php:194
+#: admin/inc/preset/panels/free-vs-pro.php:201
+#: admin/inc/preset/panels/free-vs-pro.php:209
+#: admin/inc/preset/panels/free-vs-pro.php:210
+#: admin/inc/preset/panels/free-vs-pro.php:217
+#: admin/inc/preset/panels/free-vs-pro.php:225
+#: admin/inc/preset/panels/free-vs-pro.php:233
+#: admin/inc/preset/panels/free-vs-pro.php:240
+#: admin/inc/preset/panels/free-vs-pro.php:241
+#: admin/inc/preset/panels/free-vs-pro.php:249
+#: admin/inc/preset/panels/free-vs-pro.php:256
+#: admin/inc/preset/panels/free-vs-pro.php:264
+#: admin/inc/preset/panels/free-vs-pro.php:265
+#: admin/inc/preset/panels/free-vs-pro.php:272
+#: admin/inc/preset/panels/free-vs-pro.php:279
+#: admin/inc/preset/panels/free-vs-pro.php:287
+#: admin/inc/preset/panels/free-vs-pro.php:288
+#: admin/inc/preset/panels/free-vs-pro.php:296
+#: admin/inc/preset/panels/free-vs-pro.php:303
+#: admin/inc/preset/panels/free-vs-pro.php:304
+#: admin/inc/preset/panels/free-vs-pro.php:310
+#: admin/inc/preset/panels/free-vs-pro.php:376
+#: admin/inc/preset/panels/free-vs-pro.php:389
+#: admin/inc/preset/panels/free-vs-pro.php:390
+#: admin/inc/preset/panels/free-vs-pro.php:414
+#: admin/inc/preset/panels/free-vs-pro.php:422
+#: admin/inc/preset/panels/free-vs-pro.php:429
+#: admin/inc/preset/panels/free-vs-pro.php:430
+#: admin/inc/preset/panels/free-vs-pro.php:446
+#: admin/inc/preset/panels/free-vs-pro.php:462
+#: admin/inc/preset/panels/free-vs-pro.php:477
+#: admin/inc/preset/panels/free-vs-pro.php:478
+#: admin/inc/preset/panels/free-vs-pro.php:485
+#: admin/inc/preset/panels/free-vs-pro.php:491
+#: admin/inc/preset/panels/free-vs-pro.php:492
+#: admin/inc/preset/panels/free-vs-pro.php:498
+#: admin/inc/preset/panels/free-vs-pro.php:514
+#: admin/inc/preset/panels/free-vs-pro.php:515
+msgid "Yes"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:57
+msgid "Instant filtering on selection, no submit button required."
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:66
+msgid "Submit Button Text"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:75
+#: admin/inc/preset/panels/filters.php:416
+msgid "Logic Operator"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:78
+#: admin/inc/preset/panels/filters.php:419
+msgid "AND"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:79
+#: admin/inc/preset/panels/filters.php:420
+msgid "OR"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:82
+msgid "AND: a product must match every filter."
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:83
+msgid "OR: a product must match at least one filter."
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:109
+msgid "Advanced"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:111
+msgid "These are only needed when the filter cannot work out where your theme puts the product list. Leave them empty unless filtering is not updating part of the page."
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:114
+msgid "Products Wrapper Selector Class"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:116
+#: admin/inc/preset/panels/appearance.php:124
+#: admin/inc/preset/panels/appearance.php:132
+msgid "Detected automatically"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:117
+msgid "The selector wrapping the product list. Leave empty to detect it automatically."
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:122
+msgid "Products Count Div Selector Class"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:125
+msgid "The selector wrapping the result count. Leave empty to detect it automatically."
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:130
+msgid "Products Pagination Div Selector Class"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:133
+msgid "The selector wrapping the pagination. Leave empty to detect it automatically."
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:140
+msgid "Product Columns and Rows"
+msgstr ""
+
+#. translators: 1: Link open, 2: Link close
+#: admin/inc/preset/panels/appearance.php:145
+msgid "Set these under %1$sAppearance > Customize > WooCommerce > Product Catalog%2$s. A product list added by a shortcode or a page builder uses its own columns and limit instead."
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:153
+msgid "Scroll to Top After Filtering"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:161
+msgid "Automatically scrolls the page to the top after filters are applied."
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:166
+msgid "Show/Hide Each Filter"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:176
+msgid "Open/Close each filter by clicking on button."
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:187
+msgid "Preloaders"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:191
+msgid "Preloader 1"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:192
+msgid "Preloader 2"
+msgstr ""
+
+#: admin/inc/preset/panels/appearance.php:193
+msgid "Preloader 3"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:21
+msgid "Available in Pro"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:51
+#: admin/inc/preset/panels/design.php:70
+msgid "Filter Box"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:52
+msgid "OffCanvas Menu"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:53
+#: admin/inc/preset/panels/free-vs-pro.php:387
+msgid "Typography"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:54
+#: admin/inc/preset/panels/design.php:626
+msgid "Filter Styles"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:62
+msgid "Primary Color"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:74
+#: admin/inc/preset/panels/design.php:88
+msgid "Text Color"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:84
+msgid "Filter Box Heading"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:96
+msgid "Bottom Margin"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:108
+msgid "Spacing Between Filters"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:118
+msgid "Item Spacing"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:128
+msgid "Max Height of Filter"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:134
+msgid "Set 0 for auto height."
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:135
+msgid "A scroll bar will appear if the height of the filter exceed Max Height."
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:142
+msgid "Heading Typography"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:146
+#: admin/inc/preset/panels/design.php:256
+msgid "Font Family"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:177
+#: admin/inc/preset/panels/design.php:283
+msgid "Font Style"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:195
+#: admin/inc/preset/panels/design.php:304
+msgid "Text Transform"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:208
+msgid "Text Decoration"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:221
+#: admin/inc/preset/panels/design.php:325
+msgid "Line Height"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:231
+#: admin/inc/preset/panels/design.php:335
+msgid "Letter Spacing"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:241
+#: admin/inc/preset/panels/design.php:345
+msgid "Font Size"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:253
+msgid "Content Typography"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:358
+msgid "Trigger Button"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:361
+msgid "Button Type"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:364
+msgid "Don't Display"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:365
+msgid "Font Icon"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:371
+msgid "Button Shape"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:374
+msgid "Square"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:375
+msgid "Round"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:376
+msgid "Rounded Square"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:377
+msgid "Animating Blob"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:383
+msgid "Predefined Icon Style"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:386
+msgid "Style 1"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:387
+msgid "Style 2"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:388
+msgid "Style 3"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:389
+msgid "Style 4"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:390
+msgid "Style 5"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:391
+msgid "Style 6"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:392
+msgid "Style 7"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:393
+msgid "Style 8"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:394
+msgid "Style 9"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:395
+msgid "Style 10"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:396
+msgid "Style 11"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:397
+msgid "Style 12"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:398
+msgid "Style 13"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:399
+msgid "Style 14"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:400
+msgid "Style 15"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:401
+msgid "Style 16"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:409
+msgid "Choose Open Trigger Icon"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:420
+msgid "Choose Close Trigger Icon"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:433
+msgid "Trigger Button Position"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:436
+msgid "Top Left"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:437
+msgid "Top Middle"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:438
+msgid "Top Right"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:439
+msgid "Bottom Left"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:440
+msgid "Bottom Middle"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:441
+msgid "Bottom Right"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:442
+msgid "Middle Left"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:443
+msgid "Middle Right"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:451
+msgid "Offset from Top"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:458
+msgid "Offset from Bottom"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:465
+msgid "Offset from Left"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:472
+msgid "Offset from Right"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:483
+msgid "Trigger Button Size"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:486
+msgid "Button Size"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:493
+msgid "Icon Size"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:504
+msgid "Trigger Button Colors"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:507
+msgid "Background Color"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:514
+msgid "Background Color (Hover)"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:521
+msgid "Icon Color"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:528
+msgid "Icon Color (Hover)"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:537
+msgid "OffCanvas Panel Trigger Class"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:541
+msgid "You can use the above class name to trigger the OffCanvas Panel with any link, icon or button."
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:548
+msgid "OffCanvas Panel"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:549
+msgid "Panel Position"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:552
+msgid "Left"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:556
+msgid "Right"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:562
+msgid "Panel Width"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:574
+msgid "Panel Background Color"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:581
+msgid "Show Scroll Bar"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:594
+msgid "Scroll Bar Width"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:606
+msgid "Drag Rail Color"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:613
+msgid "Drag Bar Color"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:628
+msgid "The free version uses the first style of each control. Pro opens up the rest, along with the color and size settings for each one."
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:634
+msgid "Checkbox &amp; Radio Style"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:636
+msgid "Style 1 — plain (in use)"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:637
+msgid "Style 2 — filled with a tick"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:638
+msgid "Style 3 — outlined"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:639
+msgid "Style 4 — soft fill"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:640
+msgid "Style 5 — rounded fill"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:641
+msgid "Style 6 — inner square"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:642
+msgid "Style 7 — light tick"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:643
+msgid "Style 8 — solid block"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:644
+msgid "Style 9 — hand-drawn tick"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:645
+msgid "Style 10 — pill button"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:646
+msgid "Style 11 — bordered fill"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:648
+msgid "11 styles in Pro."
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:652
+msgid "Toggle Style"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:654
+#: admin/inc/preset/panels/design.php:669
+#: admin/inc/preset/panels/design.php:684
+#: admin/inc/preset/panels/design.php:712
+msgid "Style 1 (in use)"
+msgstr ""
+
+#. translators: %d: style number.
+#: admin/inc/preset/panels/design.php:658
+#: admin/inc/preset/panels/design.php:673
+#: admin/inc/preset/panels/design.php:688
+#: admin/inc/preset/panels/design.php:716
+msgid "Style %d"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:663
+#: admin/inc/preset/panels/design.php:678
+#: admin/inc/preset/panels/design.php:693
+msgid "10 styles in Pro."
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:667
+msgid "Button Style"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:682
+msgid "Price Slider Style"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:697
+msgid "Dropdown Style"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:699
+msgid "Default (in use)"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:700
+msgid "Accent Bar"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:701
+msgid "Card"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:702
+msgid "Heavy"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:703
+msgid "Notched"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:704
+msgid "Offset"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:706
+msgid "6 styles in Pro, plus a styled dropdown in place of the browser one."
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:710
+msgid "Multi Select Style"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:721
+#: admin/inc/preset/panels/design.php:747
+msgid "6 styles in Pro."
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:725
+msgid "Color Swatch Style"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:727
+#: admin/inc/preset/panels/design.php:740
+msgid "Style 1 — corner badge (in use)"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:728
+#: admin/inc/preset/panels/design.php:744
+msgid "Offset Shadow"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:729
+msgid "Tick"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:730
+msgid "Inset Dot"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:731
+msgid "Inner Ring"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:732
+msgid "Notch"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:734
+msgid "6 styles in Pro, with square or round swatches."
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:738
+msgid "Image Swatch Style"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:741
+msgid "Overlay"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:742
+msgid "Spotlight"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:743
+msgid "Inset Frame"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:745
+msgid "Caption Bar"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:751
+#: admin/inc/preset/panels/free-vs-pro.php:434
+msgid "Loading Animation"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:753
+msgid "3 included"
+msgstr ""
+
+#. translators: %d: animation number.
+#: admin/inc/preset/panels/design.php:757
+msgid "Animation %d"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:761
+msgid "Your own image"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:763
+msgid "16 animations in Pro, or upload your own."
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:767
+msgid "Control Colors &amp; Sizes"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:769
+msgid "Border, background, icon and active colors"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:770
+msgid "Size for every control"
+msgstr ""
+
+#: admin/inc/preset/panels/design.php:772
+msgid "Set the colors and size of each control separately."
+msgstr ""
+
+#: admin/inc/preset/panels/display.php:9
+msgid "Shortcode"
+msgstr ""
+
+#: admin/inc/preset/panels/display.php:12
+msgid "Copy Shortcode"
+msgstr ""
+
+#: admin/inc/preset/panels/display.php:19
+msgid "Convert Filters to OffCanvas (Responsive)"
+msgstr ""
+
+#: admin/inc/preset/panels/display.php:25
+msgid "Switches filters to an OffCanvas layout when the screen width drops below the specified value."
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:33
+msgid "Filters to Display"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:38
+msgid "Enable/Disable the filters. Click on the title to highlight the filter."
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:41
+#: admin/inc/preset/panels/filters.php:179
+msgid "Sorting"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:65
+#: admin/inc/preset/panels/filters.php:155
+msgid "Price Range"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:166
+#: admin/inc/preset/panels/filters.php:190
+#: admin/inc/preset/panels/filters.php:214
+#: admin/inc/preset/panels/filters.php:238
+#: admin/inc/preset/panels/filters.php:262
+#: admin/inc/preset/panels/filters.php:286
+#: admin/inc/preset/panels/filters.php:310
+#: admin/inc/preset/panels/filters.php:336
+msgid "Title"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:275
+#: public/inc/filter/render/active-filter-items.php:181
+msgid "On Sale Products"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:299
+msgid "In Stock Products"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:345
+msgid "Show Product Count"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:357
+msgid "Hide Term Name"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:369
+msgid "Display Type"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:372
+msgid "Radio"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:373
+msgid "Checkbox"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:374
+msgid "Dropdown"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:375
+msgid "Multi Select"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:376
+msgid "Button"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:377
+msgid "Toggle"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:379
+msgid "Image"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:383
+msgid "Click on the \"Configure Term Options\" Button to configure Color."
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:386
+msgid "Click on the \"Configure Term Options\" Button to configure Image."
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:391
+msgid "Placeholder Text"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:432
+msgid "ID"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:433
+msgid "Name"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:434
+msgid "Count"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:435
+msgid "Name (Numeric)"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:441
+msgid "Order Type"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:444
+msgid "Ascending"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:445
+msgid "Descending"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:457
+#: admin/inc/preset/panels/filters.php:523
+msgid "Display Option"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:460
+#: admin/inc/preset/panels/filters.php:526
+msgid "Display All"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:461
+#: admin/inc/preset/panels/filters.php:527
+msgid "Include"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:462
+msgid "Exclude"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:468
+#: admin/inc/preset/panels/filters.php:533
+msgid "Include Terms"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:484
+msgid "Exclude Terms"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:504
+msgid "Indent Category"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:555
+msgid "Field Orientation"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:558
+msgid "Vertical"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:559
+msgid "Horizontal"
+msgstr ""
+
+#: admin/inc/preset/panels/filters.php:568
+msgid "Configure Term Options"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:47
+msgid "Demo"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:122
+msgid "Feature"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:123
+msgid "Free Version"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:124
+msgid "Pro Version"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:129
+msgid "What you can filter by"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:132
+msgid "AJAX Filtering"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:133
+msgid "Results refresh in place, with no page reload."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:139
+msgid "Categories, Tags & Brands"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:146
+msgid "Product Attributes"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:147
+msgid "Any WooCommerce attribute, shown as checkboxes, radios, buttons, a dropdown, a multi select, toggles, color or image swatches."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:148
+#: admin/inc/preset/panels/free-vs-pro.php:149
+msgid "All 8 display types"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:153
+msgid "Price Range Slider"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:154
+msgid "Pro can also move the slider ends to match the products currently shown."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:155
+msgid "Narrows with category and attribute choices"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:156
+msgid "Range follows the results"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:160
+msgid "Rating, Stock & On Sale"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:167
+msgid "Product Count Beside Each Term"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:175
+msgid "Search Inside a Filter"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:176
+msgid "A search box that narrows a long list of terms as you type."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:181
+msgid "Filtering by your own data"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:184
+msgid "ACF Field Filters"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:185
+msgid "Turn Advanced Custom Fields values into filters."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:191
+msgid "Custom Meta Field Filters"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:192
+msgid "Define your own meta keys and the options shoppers pick from."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:198
+msgid "Variation Images In The Loop"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:199
+msgid "Filtering by a color shows that color on the product card."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:204
+msgid "How the filters behave"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:207
+msgid "Match Any or Match All"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:208
+msgid "Set AND or OR separately for each filter."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:214
+msgid "Hide Terms With No Products"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:215
+msgid "Drop options that would return an empty result."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:222
+msgid "Show a Filter Only Where It Applies"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:223
+msgid "Screen size appears for laptops, not for wine."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:230
+msgid "Step-by-Step Filtering"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:231
+msgid "Reveal the next filter only once the one before it is answered."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:238
+msgid "Filter As You Click"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:239
+msgid "Apply straight away, or wait for an Apply button."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:246
+msgid "Readable Filter URLs"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:247
+msgid "/shop/filter/categories-laptop/ instead of a query string."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:253
+msgid "Send Results To Another Page"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:254
+msgid "Filter from anywhere and land the shopper on your shop."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:259
+msgid "Where the filters go"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:262
+msgid "Shortcode & Block"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:263
+msgid "Drop the filter into any page, sidebar or widget area."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:269
+msgid "Attach To The Shop Archive"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:270
+msgid "Place the filter above the shop and category pages without editing a template."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:277
+msgid "Off-Canvas Panel"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:278
+msgid "A slide-out panel with its own trigger button. Pro adds show, hide and idle animations."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:280
+msgid "Yes, with animations"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:285
+msgid "Collapsible Filter Boxes"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:286
+msgid "Let shoppers fold a filter away, or cap its height and scroll."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:293
+msgid "Multi-Column Filter Layout"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:294
+msgid "Lay filters, and the terms inside them, across columns."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:301
+msgid "Reorder Filters By Dragging"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:308
+msgid "Selected Filter Chips"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:309
+msgid "Pro chooses where they sit and how they are grouped."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:311
+msgid "Yes, positioned"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:314
+msgid "Styling"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:317
+msgid "Checkbox & Radio Styles"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:319
+#: admin/inc/preset/panels/free-vs-pro.php:326
+#: admin/inc/preset/panels/free-vs-pro.php:333
+#: admin/inc/preset/panels/free-vs-pro.php:340
+#: admin/inc/preset/panels/free-vs-pro.php:347
+#: admin/inc/preset/panels/free-vs-pro.php:354
+#: admin/inc/preset/panels/free-vs-pro.php:361
+#: admin/inc/preset/panels/free-vs-pro.php:368
+msgid "1 style"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:320
+msgid "11 styles"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:324
+msgid "Price Slider Styles"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:327
+#: admin/inc/preset/panels/free-vs-pro.php:334
+#: admin/inc/preset/panels/free-vs-pro.php:341
+msgid "10 styles"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:331
+msgid "Button Styles"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:338
+msgid "Toggle Styles"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:345
+msgid "Dropdown Styles"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:346
+msgid "Pro can also replace the browser dropdown with a styled one."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:348
+#: admin/inc/preset/panels/free-vs-pro.php:355
+#: admin/inc/preset/panels/free-vs-pro.php:362
+#: admin/inc/preset/panels/free-vs-pro.php:369
+msgid "6 styles"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:352
+msgid "Multi Select Styles"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:359
+msgid "Color Swatch Styles"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:360
+msgid "Square or round, with a tick, ring, notch or offset shadow when chosen."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:366
+msgid "Image Swatch Styles"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:373
+msgid "Color & Size Controls"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:374
+msgid "Border, background, icon and active colors, plus sizing, for every control."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:380
+msgid "Live Design Previews"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:381
+msgid "Watch a control take on each setting as you change it."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:382
+msgid "Typography only"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:383
+msgid "Every control"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:388
+msgid "Google Fonts for headings and filter text, served locally if you prefer."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:394
+msgid "Filter Box Styling"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:395
+msgid "Background, border, radius, shadow, padding and spacing."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:396
+msgid "Colors & spacing"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:397
+msgid "Full control"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:400
+msgid "Results & pagination"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:403
+msgid "Paged Navigation"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:404
+msgid "Each page of results loads over AJAX instead of reloading."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:405
+#: admin/inc/preset/panels/free-vs-pro.php:406
+msgid "AJAX paging"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:411
+msgid "Load More Button"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:419
+msgid "Infinite Scroll"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:427
+msgid "Scroll To Results"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:428
+msgid "Jump to the products after a filter is applied."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:435
+msgid "Shown over the products while the new results arrive."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:436
+msgid "3 styles"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:437
+msgid "16 styles, or your own image"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:440
+msgid "Shop layout"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:443
+msgid "Shop Builder"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:444
+msgid "Build the product card itself: image, badge, title, price, rating and buttons."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:451
+msgid "Ready-Made Shop Layouts"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:452
+msgid "Eight starting points you can import and edit."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:454
+msgid "8 layouts"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:459
+msgid "Product Quick View"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:460
+msgid "Open a product in a popup without leaving the results."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:465
+msgid "Fitting your site"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:468
+msgid "Works With Your Theme"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:469
+msgid "Name the product, count and pagination selectors when a theme differs from the norm."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:470
+#: admin/inc/preset/panels/free-vs-pro.php:471
+msgid "Custom selectors"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:475
+msgid "Page Builders"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:476
+msgid "Elementor widget and Gutenberg block."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:482
+msgid "Custom CSS & JS"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:483
+msgid "Boxes for your own CSS and JavaScript in the filter settings."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:489
+msgid "Import & Export Presets"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:490
+msgid "Move a configured filter between sites."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:496
+msgid "Responsive"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:497
+msgid "Pro sets column counts and panel width per breakpoint."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:499
+msgid "Per breakpoint"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:502
+msgid "Getting help"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:505
+msgid "Support"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:507
+msgid "WordPress.org forum"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:508
+msgid "Direct support from us"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:512
+msgid "Updates"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:513
+msgid "Pro updates from your dashboard once the license is activated."
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:521
+msgid "Free"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:522
+msgid "One-off payment"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:529
+msgid "Detail Comparison"
+msgstr ""
+
+#: admin/inc/preset/panels/free-vs-pro.php:530
+msgid "Buy Now"
+msgstr ""
+
+#: admin/inc/preset/panels/import-export.php:9
+msgid "Export Settings"
+msgstr ""
+
+#: admin/inc/preset/panels/import-export.php:15
+msgid "Export Filter Settings"
+msgstr ""
+
+#: admin/inc/preset/panels/import-export.php:17
+msgid "Settings in the Filters tab are not exported. The Settings, Display Settings and Designs tabs are exported."
+msgstr ""
+
+#: admin/inc/preset/panels/import-export.php:22
+msgid "Import Settings"
+msgstr ""
+
+#: admin/inc/preset/panels/import-export.php:36
+msgid "Choose a JSON file or drag it here"
+msgstr ""
+
+#: admin/inc/preset/panels/import-export.php:40
+msgid "Import"
+msgstr ""
+
+#: admin/inc/preset/panels/wrapper.php:34
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: admin/inc/sale.php:31
+msgid "Black Friday"
+msgstr ""
+
+#: admin/inc/sale.php:32
+msgid "Get the Black Friday deal"
+msgstr ""
+
+#: admin/inc/sale.php:39
+msgid "Holiday Sale"
+msgstr ""
+
+#: admin/inc/sale.php:40
+msgid "Get the holiday deal"
+msgstr ""
+
+#. translators: %d: discount percentage
+#: admin/inc/sale.php:85
+msgid "%d%% OFF"
+msgstr ""
+
+#: admin/inc/sale.php:125
+msgid "Sale"
+msgstr ""
+
+#: admin/inc/sale.php:151
+msgid "ACF and custom meta field filters"
+msgstr ""
+
+#: admin/inc/sale.php:152
+msgid "Step-by-step filtering"
+msgstr ""
+
+#: admin/inc/sale.php:153
+msgid "Readable filter URLs"
+msgstr ""
+
+#: admin/inc/sale.php:154
+msgid "Attach filters to the shop archive"
+msgstr ""
+
+#. translators: %s: discount, e.g. 40% OFF
+#: admin/inc/sale.php:163
+msgid "Pro %s"
+msgstr ""
+
+#: admin/inc/sale.php:165
+msgid "Hide until the next sale"
+msgstr ""
+
+#: admin/inc/sale.php:170
+msgid "Filter by"
+msgstr ""
+
+#: admin/inc/sale.php:174
+#: admin/inc/sale.php:182
+msgid "On sale"
+msgstr ""
+
+#: admin/inc/sale.php:179
+msgid "Sale price"
+msgstr ""
+
+#: admin/inc/sale.php:179
+#: admin/inc/sale.php:200
+msgid "Regular price"
+msgstr ""
+
+#: admin/inc/sale.php:181
+msgid "Status"
+msgstr ""
+
+#: admin/inc/sale.php:183
+msgid "Pro features"
+msgstr ""
+
+#: admin/inc/sale.php:188
+msgid "Showing the single result"
+msgstr ""
+
+#: admin/inc/sale.php:189
+msgid "Sort by discount"
+msgstr ""
+
+#: admin/inc/sale.php:194
+msgid "Sale!"
+msgstr ""
+
+#: admin/inc/sale.php:199
+msgid "Super WooCommerce Product Filter"
+msgstr ""
+
+#: admin/inc/sale.php:207
+msgid "The premium version of this plugin. Special price for a limited time."
 msgstr ""
 
 #: public/inc/filter/fields/in-stock.php:32
@@ -1578,7 +2126,7 @@ msgid "Show In Stock Only"
 msgstr ""
 
 #: public/inc/filter/fields/on-sale.php:32
-msgid "Show On Sale only"
+msgid "Show On Sale Only"
 msgstr ""
 
 #: public/inc/filter/fields/reviews.php:43
@@ -1613,31 +2161,31 @@ msgstr ""
 msgid "Category"
 msgstr ""
 
-#: public/inc/filter/render/active-filter-items.php:195
+#: public/inc/filter/render/active-filter-items.php:194
 msgid "In Stock Product Only"
 msgstr ""
 
-#: public/inc/filter/render/active-filter-items.php:209
+#: public/inc/filter/render/active-filter-items.php:208
 msgid "Review From"
 msgstr ""
 
-#: public/inc/filter/render/active-filter-items.php:214
+#: public/inc/filter/render/active-filter-items.php:213
 msgid " reviews"
 msgstr ""
 
-#: public/inc/filter/render/active-filter-items.php:214
+#: public/inc/filter/render/active-filter-items.php:213
 msgid " review"
 msgstr ""
 
-#: public/inc/filter/render/active-filter-items.php:224
+#: public/inc/filter/render/active-filter-items.php:223
 msgid "Rating By"
 msgstr ""
 
-#: public/inc/filter/render/active-filter-items.php:233
+#: public/inc/filter/render/active-filter-items.php:232
 msgid " stars"
 msgstr ""
 
-#: public/inc/filter/render/active-filter-items.php:233
+#: public/inc/filter/render/active-filter-items.php:232
 msgid " star"
 msgstr ""
 
@@ -1653,13 +2201,13 @@ msgstr ""
 msgid "Invalid request data!"
 msgstr ""
 
-#: public/inc/filter/render/ajax-request.php:99
+#: public/inc/filter/render/ajax-request.php:103
 msgid "Item Found"
 msgid_plural "Items Found"
 msgstr[0] ""
 msgstr[1] ""
 
 #. translators: Placeholders: %1$s and %2$s are <strong> tags. %3$s and %4$s are <a> tags
-#: super-product-filter.php:52
+#: super-product-filter.php:70
 msgid "%1$sSuper Product Filter for WooCommerce %2$s requires WooCommerce Plugin. Please install and activate %3$sWooCommerce%4$s."
 msgstr ""
