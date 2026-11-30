@@ -23,6 +23,7 @@ defined('ABSPATH') || die();
                 <span class="dashicons dashicons-admin-generic"></span>
             </span>
             <h2 class="swpf-main-header"><?php esc_html_e('General Settings', 'super-product-filter'); ?></h2>
+            <a class="swpf-topbar-docs" href="https://hashthemes.com/documentation/super-product-filter-documentation/" target="_blank" rel="noopener"><span class="dashicons dashicons-book-alt" aria-hidden="true"></span><?php esc_html_e('Documentation', 'super-product-filter'); ?></a>
         </div>
 
         <div class="swpf-settings-card">

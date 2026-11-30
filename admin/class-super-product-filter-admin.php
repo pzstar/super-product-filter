@@ -21,6 +21,7 @@ class Super_Product_Filter_Admin {
         // Create a Setting Page
         add_action('admin_menu', array($this, 'register_submenu_page'));
         add_action('admin_menu', array($this, 'register_documentation_page'), 50);
+        add_action('admin_print_footer_scripts', array($this, 'documentation_links'));
 
         add_action('admin_footer', array($this, 'alert_message'));
         add_action('admin_footer', array($this, 'icon_choices'));
@@ -325,6 +326,36 @@ class Super_Product_Filter_Admin {
             return !$result;
         }
         return $result;
+    }
+
+
+    public function documentation_links() {
+        $screen = function_exists('get_current_screen') ? get_current_screen() : null;
+        $list = $screen && 'edit' === $screen->base && 'swpf-product-filter' === $screen->post_type;
+        ?>
+        <script>
+            (function () {
+                var url = <?php echo wp_json_encode('https://hashthemes.com/documentation/super-product-filter-documentation/'); ?>;
+                var menu = document.querySelector('#adminmenu a[href^="' + url.replace(/\/$/, '') + '"]');
+                if (menu) {
+                    menu.target = '_blank';
+                    menu.rel = 'noopener';
+                }
+                <?php if ($list) { ?>
+                var add = document.querySelector('.wrap .page-title-action');
+                if (add) {
+                    var docs = document.createElement('a');
+                    docs.className = 'page-title-action';
+                    docs.href = url;
+                    docs.target = '_blank';
+                    docs.rel = 'noopener';
+                    docs.textContent = <?php echo wp_json_encode(__('Documentation', 'super-product-filter')); ?>;
+                    add.insertAdjacentElement('afterend', docs);
+                }
+                <?php } ?>
+            })();
+        </script>
+        <?php
     }
 
 }
