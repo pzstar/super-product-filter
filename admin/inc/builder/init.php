@@ -300,7 +300,7 @@ class Super_Product_Filter_Builder {
                     ?></span>
 
                     <div class="swpf-topbar-actions">
-                        <a class="swpf-topbar-docs" href="https://hashthemes.com/documentation/super-product-filter-documentation/" target="_blank" rel="noopener"><span class="dashicons dashicons-book-alt" aria-hidden="true"></span><?php esc_html_e('Documentation', 'super-product-filter'); ?></a>
+                        <a class="swpf-topbar-docs" href="https://hashthemes.com/documentation/super-product-filter-documentation/#CreatingaFilter" target="_blank" rel="noopener"><span class="dashicons dashicons-book-alt" aria-hidden="true"></span><?php esc_html_e('Documentation', 'super-product-filter'); ?></a>
                         <?php
                         $trash = $post->ID ? get_delete_post_link($post->ID) : '';
 

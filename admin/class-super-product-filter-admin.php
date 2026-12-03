@@ -19,7 +19,7 @@ class Super_Product_Filter_Admin {
         $this->include_files();
 
         // Create a Setting Page
-        add_action('admin_menu', array($this, 'register_submenu_page'));
+        add_action('admin_menu', array($this, 'register_submenu_page'), 60);
         add_action('admin_menu', array($this, 'register_documentation_page'), 50);
         add_action('admin_print_footer_scripts', array($this, 'documentation_links'));
 
@@ -158,10 +158,7 @@ class Super_Product_Filter_Admin {
         add_submenu_page('edit.php?post_type=swpf-product-filter', esc_html__('Upgrade To PRO', 'super-product-filter'), esc_html__('Upgrade To PRO', 'super-product-filter'), 'manage_options', esc_url_raw('https://1.envato.market/eK5yrQ'));
     }
 
-    /**
-     * Registered on its own late hook so Documentation, which is an outbound link
-     * rather than a screen, sits at the end of the menu.
-     */
+    // Late hooks: Documentation, then Upgrade To PRO, at the end of the menu.
     public function register_documentation_page() {
         add_submenu_page('edit.php?post_type=swpf-product-filter', esc_html__('Documentation', 'super-product-filter'), esc_html__('Documentation', 'super-product-filter'), 'manage_options', esc_url_raw('https://hashthemes.com/documentation/super-product-filter-documentation/'));
     }
@@ -330,8 +327,6 @@ class Super_Product_Filter_Admin {
 
 
     public function documentation_links() {
-        $screen = function_exists('get_current_screen') ? get_current_screen() : null;
-        $list = $screen && 'edit' === $screen->base && 'swpf-product-filter' === $screen->post_type;
         ?>
         <script>
             (function () {
@@ -341,18 +336,6 @@ class Super_Product_Filter_Admin {
                     menu.target = '_blank';
                     menu.rel = 'noopener';
                 }
-                <?php if ($list) { ?>
-                var add = document.querySelector('.wrap .page-title-action');
-                if (add) {
-                    var docs = document.createElement('a');
-                    docs.className = 'page-title-action';
-                    docs.href = url;
-                    docs.target = '_blank';
-                    docs.rel = 'noopener';
-                    docs.textContent = <?php echo wp_json_encode(__('Documentation', 'super-product-filter')); ?>;
-                    add.insertAdjacentElement('afterend', docs);
-                }
-                <?php } ?>
             })();
         </script>
         <?php

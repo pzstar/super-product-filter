@@ -38,7 +38,7 @@ defined('ABSPATH') || die();
                     <?php esc_html_e('Displays only the products that belong to the selected category when filtering. Leave blank to include all categories.', 'super-product-filter'); ?><br>
                     <?php
                     /* translators: 1: Link open, 2: Link close */
-                    echo sprintf(esc_html__('Find in detail %1$shere%2$s', 'super-product-filter'), '<a href="https://hashthemes.com/documentation/super-product-filter-documentation/#Filter-Settings" target="_blank">', '</a>');
+                    echo sprintf(esc_html__('Find in detail %1$shere%2$s', 'super-product-filter'), '<a href="https://hashthemes.com/documentation/super-product-filter-documentation/#FilterSettings" target="_blank">', '</a>');
                     ?>
                 </p>
             </div>
@@ -56,7 +56,7 @@ defined('ABSPATH') || die();
                     <?php
                     esc_html_e('Instant filtering on selection, no submit button required.', 'super-product-filter');
                     /* translators: 1: Link open, 2: Link close */
-                    echo sprintf(esc_html__('Find in detail %1$shere%2$s', 'super-product-filter'), '<a href="https://hashthemes.com/documentation/super-product-filter-documentation/#Filter-Settings" target="_blank">', '</a>');
+                    echo sprintf(esc_html__('Find in detail %1$shere%2$s', 'super-product-filter'), '<a href="https://hashthemes.com/documentation/super-product-filter-documentation/#FilterSettings" target="_blank">', '</a>');
                     ?>
                 </p>
             </div>
@@ -83,7 +83,7 @@ defined('ABSPATH') || die();
                     <?php esc_html_e('OR: a product must match at least one filter.', 'super-product-filter'); ?><br>
                     <?php
                     /* translators: 1: Link open, 2: Link close */
-                    echo sprintf(esc_html__('Find in detail %1$shere%2$s', 'super-product-filter'), '<a href="https://hashthemes.com/documentation/super-product-filter-documentation/#Filter-Settings" target="_blank">', '</a>');
+                    echo sprintf(esc_html__('Find in detail %1$shere%2$s', 'super-product-filter'), '<a href="https://hashthemes.com/documentation/super-product-filter-documentation/#FilterSettings" target="_blank">', '</a>');
                     ?>
                 </p>
             </div>
@@ -175,7 +175,7 @@ defined('ABSPATH') || die();
                     <?php
                     esc_html_e('Open/Close each filter by clicking on button.', 'super-product-filter');
                     /* translators: 1: Link open, 2: Link close */
-                    echo sprintf(esc_html__('Find in detail %1$shere%2$s', 'super-product-filter'), '<a href="https://hashthemes.com/documentation/super-product-filter-documentation/#Filter-Settings" target="_blank">', '</a>');
+                    echo sprintf(esc_html__('Find in detail %1$shere%2$s', 'super-product-filter'), '<a href="https://hashthemes.com/documentation/super-product-filter-documentation/#FilterSettings" target="_blank">', '</a>');
                     ?>
                 </p>
             </div>
