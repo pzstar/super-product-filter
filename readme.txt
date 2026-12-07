@@ -4,7 +4,7 @@ Tags: ajax filter, ajax product filter, product filter, woocommerce ajax filter,
 Requires at least: 6.3
 Requires PHP: 7.2
 Tested up to: 7.1
-Stable tag: 2.1.1
+Stable tag: 2.1.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -181,6 +181,11 @@ For premium upgrade, please click below link <br>
 <li>Activate the plugin through the 'Plugins' menu in WordPress</li>
 
 == Changelog ==
+= 2.1.2 - 7 Dec, 2026 =
+* New - A Documentation link at the top of the filter builder and the General Settings screen, opening the matching section of the documentation
+* Changed - The Documentation menu item opens in a new tab, and Upgrade To PRO now sits last in the menu
+* Fixed - The "Find in detail here" links under the filter settings pointed to a section of the documentation that no longer exists
+
 = 2.1.1 - 22 Nov, 2026 =
 * New - Black Friday and Christmas & New Year sale on Super WooCommerce Product Filter: while a sale is on, a deal card on the All Filters screen (it can be hidden until the next sale), a tag beside Upgrade to Pro in the filter builder, a Sale badge on the Upgrade To PRO menu item and a link on the Plugins screen
 * Fixed - On a category or tag archive with OR between filters, products from other categories could show up; the archive's own term now always applies
